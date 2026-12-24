@@ -1,0 +1,1 @@
+ReceiptDesk is a windows app for creating receipts without needing a full POS system. My software allows creating, Receipts, Packaging Slips and Invoices. The software allows customisation, allowing you to enter business details. Please do not try to copy my software.
